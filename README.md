@@ -17,11 +17,13 @@
 
 ---
 
+<br />
+
 <div align="center">
-
-## About Me
-
+<strong>About Me</strong>
 </div>
+
+<br />
 
 Hey, I'm **Chalyn**. I build software around AI, web3, and the web.
 
@@ -39,29 +41,44 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 
 ---
 
+<br />
+
 <div align="center">
-
-## Tech Stack
-
+<strong>Tech Stack</strong>
 </div>
 
+<br />
+
 <div align="center">
 
-### Languages
+**Languages**
+
+<br />
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frameworks & Tools
+<br />
+
+**Frameworks & Tools**
+
+<br />
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### AI & Cloud
+<br />
+
+**AI & Cloud**
+
+<br />
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
@@ -70,9 +87,15 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 
 ---
 
-<div align="center">
+<br />
 
-## Stats
+<div align="center">
+<strong>Stats</strong>
+</div>
+
+<br />
+
+<div align="center">
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff)](https://git.io/streak-stats)
 
@@ -80,9 +103,15 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 
 ---
 
-<div align="center">
+<br />
 
-## Connect
+<div align="center">
+<strong>Connect</strong>
+</div>
+
+<br />
+
+<div align="center">
 
 Building something cool, or just want to talk AI, code, or weird ideas? Say hey.
 
