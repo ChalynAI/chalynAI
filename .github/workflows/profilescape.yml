@@ -9,6 +9,7 @@ on:
     paths:
       - ".github/workflows/profilescape.yml"
       - ".github/profilescape.json"
+      - ".github/scripts/patch-grid-bg.py"
 
 permissions:
   contents: write
@@ -32,8 +33,17 @@ jobs:
           publish: none
           readme: README.md
 
+      - name: Blend card into GitHub background
+        run: python .github/scripts/patch-grid-bg.py
+
       - name: Commit contribution grid
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: update contribution grid [skip ci]"
-          file_pattern: README.md assets/contrib/*
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/contrib
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: update contribution grid [skip ci]"
+          git push
