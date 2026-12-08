@@ -79,6 +79,11 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3)](https://git.io/streak-stats)
 
+<br />
+
+<!-- profilescape:start -->
+<!-- profilescape:end -->
+
 </div>
 
 ---
