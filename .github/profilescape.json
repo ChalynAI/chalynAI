@@ -1,0 +1,45 @@
+{
+  "theme": "monochrome",
+  "cards": ["grid"],
+  "modes": ["dark", "light"],
+  "animate": true,
+  "history": "full",
+  "colors": {
+    "accentA": "#8A8A8A",
+    "accentB": "#FFFFFF",
+    "empty": "#1A1A1A",
+    "success": "#C8C8C8"
+  },
+  "darkColors": {
+    "bg": "#000000",
+    "panel": "#000000",
+    "panelAlt": "#0A0A0A",
+    "border": "#2A2A2A",
+    "text": "#F5F5F5",
+    "muted": "#9A9A9A",
+    "faint": "#5A5A5A",
+    "chipBg": "#141414",
+    "empty": "#141414",
+    "accentA": "#8A8A8A",
+    "accentB": "#FFFFFF",
+    "grid": "#FFFFFF",
+    "gridOpacity": 0.06,
+    "glowOpacity": 0
+  },
+  "lightColors": {
+    "bg": "#FFFFFF",
+    "panel": "#FFFFFF",
+    "panelAlt": "#F5F5F5",
+    "border": "#E0E0E0",
+    "text": "#111111",
+    "muted": "#666666",
+    "faint": "#A0A0A0",
+    "chipBg": "#F0F0F0",
+    "empty": "#EBEBEB",
+    "accentA": "#666666",
+    "accentB": "#111111",
+    "grid": "#000000",
+    "gridOpacity": 0.06,
+    "glowOpacity": 0
+  }
+}

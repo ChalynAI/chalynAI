@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profilescape.yml"
+      - ".github/profilescape.json"
 
 permissions:
   contents: write
@@ -16,6 +17,7 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: chethandvg/profilescape-grid@v1
         with:
           username: ChalynAI
@@ -24,4 +26,5 @@ jobs:
           modes: dark,light
           animate: true
           history: full
+          config: .github/profilescape.json
           readme: README.md
