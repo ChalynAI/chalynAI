@@ -51,39 +51,19 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 <div align="center">
 
-<br />
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,nodejs,git,docker,aws,vercel&theme=dark" alt="Tech stack" />
 
-**Languages**
-
-<br />
+<br /><br />
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-<br />
-
-**Frameworks & Tools**
-
-<br />
-
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-<br />
-
-**AI & Cloud**
-
-<br />
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
@@ -97,7 +77,16 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff)](https://git.io/streak-stats)
+<img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=ChalynAI&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=e6edf3&icon_color=8b949e&text_color=8b949e" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=ChalynAI&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e" alt="Top languages" />
+
+<br />
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3)](https://git.io/streak-stats)
+
+<br />
+
+<img src="https://github-profile-trophy.vercel.app/?username=ChalynAI&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
 
 </div>
 
