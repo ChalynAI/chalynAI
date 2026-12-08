@@ -10,6 +10,10 @@
 
 <br />
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&height=40&lines=forward+engineer;web3+%E2%97%82+ai+%E2%97%82+security;building+at+Savvvy+Security;shipping+ideas+into+reality)](https://git.io/typing-svg)
+
+<br />
+
 [![GitHub](https://img.shields.io/badge/GitHub-ChalynAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChalynAI)
 [![Profile views](https://komarev.com/ghpvc/?username=ChalynAI&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/ChalynAI)
 
