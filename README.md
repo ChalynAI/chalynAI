@@ -27,17 +27,17 @@
 
 ---
 
-Hey, I'm **Chalyn**. I build software around AI, web3, and the web.
+Hey, I'm **Chalyn**. I build software around AI, web3 and security.
 
-I like clean architecture, sharp UX, and tools that are actually useful. Most days you'll find me between a terminal and the next thing I'm shipping.
+I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that actually digs into alerts, and the same team builds apps, sites and AI agents for clients.
 
 <details>
-<summary><b>More</b></summary>
+<summary><b>▸ More</b></summary>
 <br />
 
-- Working on AI systems, automation, and product-facing ML
-- Prefer shipping early and iterating over waiting for perfect
-- Outside of code: new tools, papers, and random side builds
+- Working on AI agents, automation and keeping systems secure
+- I'd rather ship early and keep improving than wait for perfect
+- Outside of code I'm usually testing new tools or hacking on side builds
 
 </details>
 
