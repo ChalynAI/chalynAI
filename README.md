@@ -4,11 +4,11 @@
 
 ### Building at the edge of intelligence
 
-<img src="assets/banner.jpg" alt="ChalynAI banner — ethereal winged figure on black" width="100%" />
+<img src="assets/banner.jpg" alt="ChalynAI banner" width="100%" />
 
 <br />
 
-**AI engineer · Builder · Explorer of what’s next**
+**forward engineer ⟡ web3 ⟡ ai ⟡ shipping**
 
 <br />
 
@@ -85,26 +85,7 @@ I care about clean architecture, sharp UX, and AI that feels useful — not just
 
 ## GitHub Pulse
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ChalynAI&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=c9c9c9&text_color=c9c9c9" alt="ChalynAI GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChalynAI&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9c9c9" alt="Top languages" />
-
-<br />
-
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-
-## Currently Exploring
-
-| Focus | Status |
-|:-----:|:------:|
-| AI Agents & orchestration | In progress |
-| Full-stack product builds | Active |
-| Systems that feel magical | Always |
 
 </div>
 
@@ -117,6 +98,7 @@ I care about clean architecture, sharp UX, and AI that feels useful — not just
 If you're building something bold — or just want to talk AI, code, or weird ideas — say hey.
 
 [![GitHub](https://img.shields.io/badge/Follow-ChalynAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChalynAI)
+[![X](https://img.shields.io/badge/X-@chalynsmit-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/chalynsmit)
 
 <br />
 
