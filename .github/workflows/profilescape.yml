@@ -16,7 +16,7 @@ jobs:
         with:
           username: ChalynAI
           cards: grid
-          theme: aurora
+          theme: monochrome
           modes: dark,light
           animate: true
           history: full
