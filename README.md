@@ -1,8 +1,6 @@
 <div align="center">
 
-# ✦ ChalynAI ✦
-
-### Building at the edge of intelligence
+# ChalynAI
 
 <img src="assets/banner.jpg" alt="ChalynAI banner" width="100%" />
 
@@ -15,14 +13,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ChalynAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChalynAI)
 [![Profile views](https://komarev.com/ghpvc/?username=ChalynAI&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/ChalynAI)
 
-<br />
-
-```text
- ▸ crafting intelligent systems
- ▸ shipping ideas into reality
- ▸ always learning, always building
-```
-
 </div>
 
 ---
@@ -33,18 +23,17 @@
 
 </div>
 
-Hey — I'm **Chalyn**. I build things that think a little, move a little, and hopefully help a lot.
+Hey, I'm **Chalyn**. I build software around AI, web3, and the web.
 
-I care about clean architecture, sharp UX, and AI that feels useful — not just impressive. Whether it's agents, apps, or experiments that shouldn't work but somehow do, I'm usually somewhere between a terminal and a wild idea.
+I like clean architecture, sharp UX, and tools that are actually useful. Most days you'll find me between a terminal and the next thing I'm shipping.
 
 <details>
-<summary><b>✦ A little more</b></summary>
+<summary><b>More</b></summary>
 <br />
 
-- Currently deep in **AI systems**, automation, and product-facing ML
-- Obsessed with turning complex ideas into something people actually want to use
-- Big believer in shipping early, iterating hard, and keeping the craft honest
-- When I'm not coding: exploring new tools, reading papers, or chasing the next build
+- Working on AI systems, automation, and product-facing ML
+- Prefer shipping early and iterating over waiting for perfect
+- Outside of code: new tools, papers, and random side builds
 
 </details>
 
@@ -83,7 +72,7 @@ I care about clean architecture, sharp UX, and AI that feels useful — not just
 
 <div align="center">
 
-## GitHub Pulse
+## Stats
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff)](https://git.io/streak-stats)
 
@@ -93,15 +82,11 @@ I care about clean architecture, sharp UX, and AI that feels useful — not just
 
 <div align="center">
 
-## Let's Connect
+## Connect
 
-If you're building something bold — or just want to talk AI, code, or weird ideas — say hey.
+Building something cool, or just want to talk AI, code, or weird ideas? Say hey.
 
 [![GitHub](https://img.shields.io/badge/Follow-ChalynAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChalynAI)
 [![X](https://img.shields.io/badge/X-@chalynsmit-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/chalynsmit)
-
-<br />
-
-*✦ Built with intention. Shipped with curiosity. ✦*
 
 </div>
