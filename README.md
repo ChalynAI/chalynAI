@@ -17,13 +17,9 @@
 
 ---
 
-<br />
-
 <div align="center">
-<strong>About Me</strong>
+<h3>About Me</h3>
 </div>
-
-<br />
 
 ---
 
@@ -43,13 +39,9 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 ---
 
-<br />
-
 <div align="center">
-<strong>Tech Stack</strong>
+<h3>Tech Stack</h3>
 </div>
-
-<br />
 
 ---
 
@@ -93,13 +85,9 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 ---
 
-<br />
-
 <div align="center">
-<strong>Stats</strong>
+<h3>Stats</h3>
 </div>
-
-<br />
 
 ---
 
@@ -111,13 +99,9 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 ---
 
-<br />
-
 <div align="center">
-<strong>Connect</strong>
+<h3>Connect</h3>
 </div>
-
-<br />
 
 ---
 
