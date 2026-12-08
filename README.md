@@ -2,7 +2,7 @@
 
 # ChalynAI
 
-<img src="assets/banner.jpg" alt="ChalynAI banner" width="100%" />
+<img src="assets/banner-star.jpg" alt="ChalynAI banner" width="100%" />
 
 <br />
 
