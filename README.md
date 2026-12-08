@@ -1,6 +1,6 @@
 <div align="center">
 
-# ChalynAI
+# ✦ ChalynAI ✦
 
 <img src="assets/banner-star.jpg" alt="ChalynAI banner" width="100%" />
 
@@ -11,6 +11,17 @@
 <br />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&height=40&lines=forward+engineer;web3+%E2%97%82+ai+%E2%97%82+security;building+at+Savvvy+Security;shipping+ideas+into+reality)](https://git.io/typing-svg)
+
+<br />
+
+<!-- profilescape:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChalynAI/chalynAI/profilescape-output/grid-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ChalynAI/chalynAI/profilescape-output/grid-light.svg" alt="Contribution grid: 2,344 contributions in the last 12 months" width="100%" />
+</picture>
+
+<!-- profilescape:end -->
 
 <br />
 
@@ -78,17 +89,6 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 <div align="center">
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3)](https://git.io/streak-stats)
-
-<br />
-
-<!-- profilescape:start -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChalynAI/chalynAI/profilescape-output/grid-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ChalynAI/chalynAI/profilescape-output/grid-light.svg" alt="Contribution grid: 2,344 contributions in the last 12 months" width="100%" />
-</picture>
-
-<!-- profilescape:end -->
 
 </div>
 
