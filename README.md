@@ -25,6 +25,8 @@
 
 <br />
 
+---
+
 Hey, I'm **Chalyn**. I build software around AI, web3, and the web.
 
 I like clean architecture, sharp UX, and tools that are actually useful. Most days you'll find me between a terminal and the next thing I'm shipping.
@@ -49,7 +51,11 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 
 <br />
 
+---
+
 <div align="center">
+
+<br />
 
 **Languages**
 
@@ -95,6 +101,8 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 
 <br />
 
+---
+
 <div align="center">
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff)](https://git.io/streak-stats)
@@ -110,6 +118,8 @@ I like clean architecture, sharp UX, and tools that are actually useful. Most da
 </div>
 
 <br />
+
+---
 
 <div align="center">
 
