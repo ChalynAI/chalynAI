@@ -77,16 +77,7 @@ I cofounded [Savvvy Security](https://savvvydev.com). We run a 24/7 SOC that act
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=ChalynAI&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=e6edf3&icon_color=8b949e&text_color=8b949e" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=ChalynAI&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e" alt="Top languages" />
-
-<br />
-
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ChalynAI&theme=dark&hide_border=true&background=00000000&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3)](https://git.io/streak-stats)
-
-<br />
-
-<img src="https://github-profile-trophy.vercel.app/?username=ChalynAI&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
 
 </div>
 
