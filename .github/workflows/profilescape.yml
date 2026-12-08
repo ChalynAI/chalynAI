@@ -18,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: chethandvg/profilescape-grid@v1
         with:
           username: ChalynAI
@@ -27,4 +28,12 @@ jobs:
           animate: true
           history: full
           config: .github/profilescape.json
+          output_dir: assets/contrib
+          publish: none
           readme: README.md
+
+      - name: Commit contribution grid
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update contribution grid [skip ci]"
+          file_pattern: README.md assets/contrib/*
