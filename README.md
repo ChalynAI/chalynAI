@@ -13,10 +13,12 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&height=40&lines=forward+engineer;web3+%E2%97%82+ai+%E2%97%82+security;building+at+Savvvy+Security;shipping+ideas+into+reality)](https://git.io/typing-svg)
 
 <!-- profilescape:start -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib/grid-dark.svg" />
-  <img src="assets/contrib/grid-light.svg" alt="Contribution grid: 2,353 contributions in the last 12 months" width="100%" />
+  <img src="assets/contrib/grid-light.svg" alt="Contribution grid: 2,381 contributions in the last 12 months" width="100%" />
 </picture>
+
 <!-- profilescape:end -->
 
 <br />
