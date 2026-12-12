@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib/grid-dark.svg" />
-  <img src="assets/contrib/grid-light.svg" alt="Contribution grid: 2,416 contributions in the last 12 months" width="100%" />
+  <img src="assets/contrib/grid-light.svg" alt="Contribution grid: 2,434 contributions in the last 12 months" width="100%" />
 </picture>
 
 <!-- profilescape:end -->
